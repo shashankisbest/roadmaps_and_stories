@@ -14,7 +14,7 @@ import {
 import "@xyflow/react/dist/style.css";
 
 export function RoadmapNode({ id, data, selected }) {
-  const title = data.title || data.label || "Roadmap step";
+  const title = data.title || data.label || "";
   const description = data.description || "";
   if (data.readOnly) {
     return (
@@ -31,10 +31,11 @@ export function RoadmapNode({ id, data, selected }) {
   return (
     <article className={`roadmap-canvas-node${selected ? " selected" : ""}`}>
       <Handle type="target" position={Position.Left} aria-label="Connect from previous step" />
-      <span className="roadmap-node-label">ROADMAP STEP</span>
+      {/* <span className="roadmap-node-label">ROADMAP STEP</span> */}
       <input
         className="roadmap-node-title"
         value={title}
+        placeholder="Type your step here!..."
         aria-label="Roadmap step title"
         onChange={(event) => data.onChange(id, "title", event.target.value)}
         onPointerDown={(event) => event.stopPropagation()}

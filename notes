@@ -94,6 +94,8 @@ example of serialization and deserialization in Django REST Framework:
 um...hashing:
 basically on comments
 same comments same hash.
+so, if someone comments twice same...only one will be displayed or so
+
 
 
 my idea(premature) is:
@@ -111,3 +113,56 @@ later: for roadmaps and stories too but for stories it doesn't make THAAAAT much
 
 garbage collection:
 for the browser cache thingy....after cache expires...to keep user's browser free....freeing the resources
+
+bworser caching: abandoned
+
+
+more:
+
+auth tokens
+connecting/changing login/reg to google login
+caching
+
+when search bar implementing:
+trie, bloomfilters, hyperloglog
+
+
+
+honestly.....my site's security has holes...but i gotta fill them the next time i get time
+
+
+
+how my roadmap engine is working:
+@xyflow/react ---- react flow ----provides the interactive canvas and graph-editing functionality
+
+I'm using an existing React library that provides the underlying infrastructure for creating node-based diagrams
+
+
+my code defines what a roadmap node looks like (design) and how users interact with it
+
+something like this"
+const nodes = [
+  {
+    id: "1",
+    position: { x: 100, y: 50 },
+    data: { label: "Python Fundamentals" }
+  },
+  {
+    id: "2",
+    position: { x: 100, y: 200 },
+    data: { label: "Django Basics" }
+  }
+];
+
+const edges = [
+  {
+    id: "e1-2",
+    source: "1",
+    target: "2"
+  }
+];
+
+dragging: usestate
+
+
+feed: mostliked and your taste from your cache = how the content will be sorted.
